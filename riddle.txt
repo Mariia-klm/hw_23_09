@@ -1,0 +1,5 @@
+rain|It falls from the sky and helps plants grow
+penguin|A bird that cannot fly and lives in Antarctica
+daisy|A flower with a yellow center and white petals
+food|What people use to replenish their energy
+honey|Golden liquid produced by bees
